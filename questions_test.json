@@ -1,0 +1,74 @@
+[
+  {
+    "question": "Quelles informations mon conseiller financier doit-il me demander avant de me proposer un placement ?",
+    "reference": "Ses objectifs d'investissement et son profil d'épargnant, sa situation professionnelle, personnelle et patrimoniale, ainsi que ses connaissances et son expérience financières.",
+    "dans_le_corpus": true,
+    "source": "INVESTIR_VOTRE_EPARGNE_2023_DEF_0.pdf, p. 7"
+  },
+  {
+    "question": "Quels documents obligatoires dois-je recevoir avant d'investir dans un fonds ou une SICAV ?",
+    "reference": "Le document d'informations clés (DIC) ; pour une introduction en bourse ou une augmentation de capital, le prospectus. Il faut les réclamer si on ne les a pas reçus.",
+    "dans_le_corpus": true,
+    "source": "INVESTIR_VOTRE_EPARGNE_2023_DEF_0.pdf, p. 8"
+  },
+  {
+    "question": "Le visa ou l'agrément de l'AMF signifie-t-il que l'AMF recommande le produit ?",
+    "reference": "Non. Il garantit seulement que les prestataires respectent la réglementation et que l'information (prospectus, document d'information) est complète et cohérente.",
+    "dans_le_corpus": true,
+    "source": "INVESTIR_VOTRE_EPARGNE_2023_DEF_0.pdf, p. 9"
+  },
+  {
+    "question": "J'achète 50 parts d'un fonds à 100 euros avec 2 % de frais d'entrée. Combien je paie de frais ?",
+    "reference": "100 euros de frais d'entrée, qui s'ajoutent aux 5 000 euros investis.",
+    "dans_le_corpus": true,
+    "source": "les-frais-des-placements-financiers-2023.pdf, p. 4"
+  },
+  {
+    "question": "Quels frais peuvent être prélevés sur un contrat d'assurance-vie en unités de compte ?",
+    "reference": "Des frais sur versement (négociables), des frais de gestion annuels (parfois plus de 1 % par an), des frais d'arbitrage et, plus rarement, des frais de retrait.",
+    "dans_le_corpus": true,
+    "source": "les-frais-des-placements-financiers-2023.pdf, p. 10"
+  },
+  {
+    "question": "Combien coûte en moyenne par an un portefeuille d'actions de 60 000 euros dans une banque traditionnelle ?",
+    "reference": "Environ 488 euros par an, soit 0,81 % (pour 10 lignes et 12 ordres de 5 000 euros), contre environ 86 euros chez les courtiers en ligne.",
+    "dans_le_corpus": true,
+    "source": "les-frais-des-placements-financiers-2023.pdf, p. 8"
+  },
+  {
+    "question": "On me propose un placement sans risque qui rapporte plus que le livret A. Est-ce crédible ?",
+    "reference": "Non, c'est un signal d'alerte : il n'existe pas de placement miracle et un rendement élevé ne peut jamais être garanti. Il faut vérifier que l'interlocuteur est autorisé et absent des listes noires de l'AMF.",
+    "dans_le_corpus": true,
+    "source": "2023_eviter_les_arnaques.pdf, p. 1"
+  },
+  {
+    "question": "Quel statut doit avoir une plateforme pour me vendre des crypto-actifs en France ?",
+    "reference": "Le statut de prestataire de services sur crypto-actifs (PSCA) ; il faut vérifier qu'elle figure sur la liste blanche des PSCA (le registre Regafi pour les produits dérivés).",
+    "dans_le_corpus": true,
+    "source": "<<_Crypto-monnaies_>>_(bitcoin,_etc_)__attention_aux_arnaques_!.pdf, p. 2"
+  },
+  {
+    "question": "Si ma plateforme de crypto-actifs fait faillite, mes avoirs sont-ils garantis ?",
+    "reference": "Non, les crypto-actifs ne sont pas couverts par le Fonds de garantie des dépôts et de résolution (FGDR), même si la plateforme est autorisée par l'AMF.",
+    "dans_le_corpus": true,
+    "source": "<<_Crypto-monnaies_>>_(bitcoin,_etc_)__attention_aux_arnaques_!.pdf, p. 3"
+  },
+  {
+    "question": "Quel est l'effet de levier maximal sur les CFD sur crypto-actifs vendus aux particuliers ?",
+    "reference": "Un effet de levier de 2, depuis le 1er août 2018.",
+    "dans_le_corpus": true,
+    "source": "<<_Crypto-monnaies_>>_(bitcoin,_etc_)__attention_aux_arnaques_!.pdf, p. 2"
+  },
+  {
+    "question": "Quel est le plafond de versement d'un PEA classique ?",
+    "reference": "Information absente des documents.",
+    "dans_le_corpus": false,
+    "source": null
+  },
+  {
+    "question": "Quel est le taux de rémunération actuel du livret A ?",
+    "reference": "Information absente des documents.",
+    "dans_le_corpus": false,
+    "source": null
+  }
+]
